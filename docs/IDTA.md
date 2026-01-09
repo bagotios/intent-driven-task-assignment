@@ -3524,10 +3524,10 @@ This specification is licensed under [CC-BY 4.0](https://creativecommons.org/lic
 
 ## Citation
 ```bibtex
-@techreport{stuckert2025dess,
-  title={Dynamic Equilibrium Spawn System (DESS): A Performance-Responsive Spawn Framework for Cooperative Action Games},
+@techreport{stuckert2026idta,
+  title={Intent-Driven Task Assignment (IDTA): n Asynchronous Decision Layer for Scalable Game AI},
   author={Stuckert, Daniel},
-  year={2025},
+  year={2026},
   institution={Independent},
   note={Version 1.0}
 }
